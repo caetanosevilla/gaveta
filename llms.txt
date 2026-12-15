@@ -1,0 +1,125 @@
+# Gaveta
+
+> Base de referências de design com 96 links em 8 categorias. Cada link traz um contexto: o que é e para que serve como referência.
+
+Como usar: escolha pelo contexto, depois abra o link para confirmar, porque os sites mudam. O contexto é um resumo, não uma fonte para citação. A mesma base em JSON, com a captura de tela de cada página quando existe: https://caetanosevilla.github.io/gaveta/links.json
+
+## Sites
+
+- [032c](https://032c.com/): Revista e marca de moda de Berlim, com loja, rádio e edições impressas. Útil para estudar direção de arte editorial agressiva e como uma revista vira marca.
+- [3 & 7](https://www.3and7.com/): Produtora de conteúdo para celular, TV e cinema, com três diretores. Útil como exemplo de site de produtora reduzido a nomes e contato em tipografia grande.
+- [Aesop](https://www.aesop.com/): Marca australiana de cuidados com pele, cabelo e corpo. Útil para e-commerce sóbrio, paleta terrosa e texto de produto cuidadoso.
+- [AGI](http://a-g-i.org/): Alliance Graphique Internationale, associação que reúne designers gráficos de destaque no mundo, com acervo de milhares de trabalhos dos membros. Útil para pesquisar autores e história do design gráfico.
+- [AIAIAI Audio](https://aiaiai.audio/): Marca dinamarquesa de equipamentos de áudio e fones para músicos e DJs, com edições em colaboração. Útil para e-commerce de produto técnico, linguagem modular e parcerias de marca.
+- [André Corboz](https://andrecorboz.usi.ch/): Base de dados sobre o historiador André Corboz (1928–2012), com imagens, temas e linha do tempo, ligada a uma exposição. Útil para navegação de acervos e projetos culturais.
+- [ATIO Studio](https://atio.studio/): Estúdio de Bérgamo, Itália, que cria sistemas visuais para identidade, web, exposições e conteúdo digital. Útil para portfólio com tipografia em escala máxima.
+- [Beings](https://beings.co/): Diretório para descobrir e escalar talentos racializados, LGBTQIA+ e com deficiência da Nova Zelândia. Útil para diretórios de pessoas, seleção de favoritos e design com foco em representação.
+- [Ben Kicic](https://www.benkicic.com/): Estúdio de Nova York que pesquisa e cria objetos e interiores, fundado em 2017. Útil para portfólio de mobiliário, fotografia de produto e layout silencioso.
+- [Canada Modern](http://www.canadamodern.org/): Arquivo do design gráfico modernista canadense de 1960 a 1985, criado por Blair Thomson. Útil para pesquisar marcas e símbolos modernistas e para estruturar acervos.
+- [dasprogramm](http://www.dasprogramm.co.uk/): Site especializado nos produtos de Dieter Rams para Braun e Vitsœ, com arquivo e conteúdo histórico. Útil para referência de design industrial funcionalista.
+- [Diplomats](https://diplomats.tv/): Produtora criativa de Paris que representa diretores. Útil para site de elenco baseado em listas, com tipografia como interface.
+- [Everyday Needs](https://www.everyday-needs.com/): Loja online com curadoria de objetos para casa e uma seção sobre quem os faz. Útil para e-commerce de curadoria e para unir produto e conteúdo editorial.
+- [GT America](http://gt-america.com/): Minisite da fonte GT America, da Grilli Type, que une góticas americanas e grotescas europeias. Útil para apresentação de fonte, testador de tipos e narrativa visual de produto.
+- [Jacquemus](https://www.jacquemus.com/): Marca de moda francesa criada por Simon Porte Jacquemus. Útil para e-commerce de moda, direção de arte solar e imagem de campanha.
+
+## Estúdios
+
+- [&Walsh](https://andwalsh.com/): Agência criativa de Nova York focada em estratégia de marca, direção de arte e produção. Útil para identidades coloridas e expressivas e embalagens com personalidade.
+- [1/1 Studio](https://1of1studio.com/): Estúdio de identidade de marca, impressos, embalagem, web e direção criativa. Útil para portfólio em formato de índice, com estética de planilha.
+- [25AH](https://www.25ah.se/): Twenty-Five Art House, agência que usa estratégia comercial como base para design pouco convencional. Útil para embalagem, identidade cultural e cases com imagem em tela cheia.
+- [Accept & Proceed](https://acceptandproceed.com/): Agência de design que trabalha marcas a partir do que elas fazem, com clientes como Vans e IBM. Útil para posicionamento com propósito e visualização de temas complexos.
+- [Anagrama](http://www.anagrama.com/): Escritório da Cidade do México que une branding, arquitetura e software. Útil para marcas aplicadas a espaços comerciais e sistemas gráficos completos.
+- [Antinomy](https://antinomy.studio/): Estúdio independente fundado em 2019 que cria marcas contemporâneas, com trabalho para a i-D. Útil para marcas de cultura e mídia e apresentação de cases.
+- [Aparelho Studio](https://aparelho.studio/): Estúdio de design e estratégia que trata marcas como interfaces, unindo experimentação e tecnologia. Site também em português. Útil para marca digital e interação experimental.
+- [AREA 17](https://area17.com/): Agência de marca, experiência e tecnologia para grandes organizações. Útil para produtos digitais institucionais, sistemas de design e sites culturais de grande porte.
+- [B.A.M.](https://bamlondon.com/): Agência de direção criativa de Lee Belcher e David McKendrick, com olhar editorial para marcas, livros e campanhas. Clientes como White Cube e Mulberry. Útil para luxo, arte e fotografia.
+- [Bielke&Yang](http://bielkeyang.com/): Escritório de Oslo especializado em identidade e construção de marca. Site em norueguês e inglês. Útil para branding escandinavo e para explicar método e valor do design.
+- [Bleed](http://bleed.com/): Estúdio escandinavo de marcas, produtos digitais e espaços. Útil para identidades com sistema forte e sites com tipografia em repetição.
+- [Bruch](https://studiobruch.com/): Estúdio austríaco, ativo desde 2014, que cria marcas para produtos, hotéis e instituições. Útil para identidade de hospitalidade e embalagem com acabamento gráfico.
+- [Buck](https://www.buck.co/): Empresa criativa global de arte, design e tecnologia, conhecida por animação. Útil para motion design, ilustração e narrativa de marca em movimento.
+- [Build](http://studio.build/): Agência de branding premiada, voltada a narrativas visuais fortes, com cases e uma seção de sobras de processo. Útil para identidade de base tipográfica e rigor modernista.
+- [Bureau Borsche](https://bureauborsche.com/): Estúdio com trabalhos para 032c, Balenciaga, Ópera Estatal da Baviera e o clube Athens Kallithea. Útil para editorial, moda, cultura e design de camisas de futebol.
+- [Bürocratik](http://www.burocratik.com/): Estúdio digital e de branding, hoje chamado Büro, com cerca de duas décadas de trabalho. Útil para sites imersivos, animação de interface e acabamento de interação.
+- [Campos](https://campo.design/): Estúdio gráfico de São Paulo, também chamado Campo, que atende instituições culturais, artistas e editoras, como o MASP. Útil para catálogos de arte e design cultural brasileiro.
+- [Carne](http://carne.work/): Site do Carne Kids que é só uma lista datada de links de trabalhos. Útil como exemplo de portfólio bruto, sem layout, próximo de um arquivo de texto.
+
+## Designers
+
+- [A. A. Trabucco-Campos](https://trabuc.co/): Sócio do Pentagram e cofundador da editora Vernacular. Trabalha com identidade, tipografia sob medida e editorial, além de IA. Útil para marcas construídas a partir de letras.
+- [Adam Ho](https://www.adamho.com/): Designer do Queens, Nova York, com prática em identidades generativas e intuitivas. O site funciona como um jogo, com níveis e experiência. Útil para portfólio lúdico e sistemas generativos.
+- [Adriel Nunes](https://adrielnunes.com/): Portfólio pessoal do designer Adriel Nunes. A página abriu em branco na leitura automática, então o conteúdo não foi conferido. Visite antes de citar.
+- [Alex Hunting](https://alexhunting.studio/): Estúdio editorial cujo fundador é membro da AGI, premiado por revistas como YCN e Footnote. Útil para design de revistas, grids editoriais e capas.
+- [Andrea Arqués](https://andreaarques.com/): Diretora criativa especializada em liderar equipes de marca dentro de empresas. Site em espanhol e inglês. Útil para branding interno e portfólio que explica liderança, não só peças.
+- [Arthur Petrillo](https://petrillo.studio/): Portfólio do designer Arthur Petrillo, com abertura em vermelho e preto que funciona como relógio e data em tipografia enorme. Útil para página inicial interativa e uso radical de poucas cores.
+- [Ben Pieratt](http://pieratt.com/): Designer que ajuda fundadores a condensar ideias em nomes e símbolos e levá-los ao produto. Útil para marcas de startups de tecnologia, naming e metáforas de produto.
+- [Bessa](http://www.rafaelbessa.com/): Rafael Bessa, designer e diretor de arte brasileiro em Nova York, com trabalhos para Google, Meta, PayPal e Nike. Útil para marca de tecnologia, ilustração e 3D.
+- [Bethany Heck](https://heckhouse.com/): Portfólio com cases de Tumblr, Medium, Vox Media e Power BI, além de textos sobre tipografia. Autora do Font Review Journal. Útil para tipografia como estrutura e cases bem escritos.
+- [Bittar](https://www.bittar.work/): Fernando Bittar, diretor criativo na BUCK com mais de 20 anos de experiência em publicidade, marca e animação. Útil para direção criativa em motion e portfólio centrado em texto.
+- [Brodie Kaman](http://brodiekaman.com/): Designer de capas de disco e identidade musical, com trabalhos para Lady Gaga, FKA Twigs e Don Toliver. Útil para design de música, lettering e texturas.
+- [Caio Orio](https://c-orio.com/): Designer visual em Londres, com projetos como o rebranding da Wise e trabalhos para IBM. Útil para marca em produto digital e ilustração.
+- [Chloe Scheffe](http://chloescheffe.com/): Designer e diretora de arte, com projetos editoriais e de marca listados em tabela por título, tipo e cliente. Útil para design editorial e portfólio em formato de índice.
+- [Danilo Rodrigues](http://danilorodrigues.com/): Designer visual sênior com mais de 16 anos em design systems e branding, para clientes como Puma, Meta e Google. Útil para apresentar sistemas de design em portfólio.
+- [David Rudnick](http://davidrudnick.org/): Designer que dirige o terrain, estúdio de design e pesquisa em Gante, Bélgica, para onde este endereço leva. Útil para tipografia expressiva, cultura musical e design gráfico autoral.
+- [Delcan & Company](https://www.delcan.co/): Estúdio de Pablo Delcan, designer e diretor de arte, com ilustração editorial, capas de livro e loja própria. Útil para conceito visual sintético e capas.
+
+## Tipografia
+
+- [205TF](http://www.205.tf/): Fundição francesa que publica fontes de designers independentes. Útil para escolher tipos autorais de tradição francesa e ver fontes em uso.
+- [A2-TYPE](https://www.a2-type.co.uk/): Fundição do estúdio londrino A2/SW/HK, com fontes de catálogo e sob medida. Útil para tipografia de marca aplicada a telas, impressos e sinalização.
+- [Blackletra](https://blackletra.com/): Fundição de São Paulo criada por Daniel Sabino em 2012, com fontes, letterings e logotipos. Útil para tipografia brasileira contemporânea.
+- [Bold Monday](https://www.boldmonday.com/): Fundição independente com espírito de gravadora indie e catálogo que inclui escritas como árabe e tailandês. Útil para famílias extensas e projetos multilíngues.
+- [Commercial Type](https://commercialtype.com/): Fundição com tipos de raiz histórica, para catálogo e encomenda. Útil para projetos editoriais e para entender licenciamento com pagamento único.
+- [Dalton Maag](https://www.daltonmaag.com/): Estúdio de tipografia fundado em 1991 que faz fontes corporativas, licenciamento e refino de logotipos. Útil para fontes exclusivas de marca em escala global.
+- [Dinamo](http://www.abcdinamo.com/): Estúdio de tipos de Berlim, com fontes, software de design, pesquisa e consultoria. Útil para fontes variáveis, ferramentas tipográficas e site de fundição com personalidade.
+- [Displaay](http://displaay.net/): Fundição independente com fontes de catálogo e sob medida, forte em sem serifa e grotescas. Útil para escolher sans contemporâneas para marcas e interfaces.
+- [Extraset](https://extraset.ch/): Fundição suíça de Genebra dirigida por membros de vários estúdios gráficos. Útil para fontes de tradição suíça criadas por designers gráficos.
+- [F37](https://f37.com/): Fundição premiada que cria fontes e logotipos para empresas, com filtros por estilo e escrita. Útil para tipos de marca e catálogo fácil de explorar.
+- [Future Fonts](https://www.futurefonts.com/): Plataforma que vende fontes ainda em desenvolvimento, de várias fundições. Útil para achar tipos experimentais cedo e como modelo de negócio de produto em versões.
+- [Grilli Type](https://www.grillitype.com/): Fundição com fontes de estética contemporânea e tradição suíça, conhecida por minisites para cada fonte. Útil para sans versáteis e lançamento de produto digital.
+- [Klim Type Foundry](https://klim.co.nz/): Estúdio de Kris Sowersby em Wellington, Nova Zelândia, com fontes como Founders Grotesk e Martina Plantijn. Útil para tipos de texto e marca e ensaios sobre o processo de criação.
+- [Kometa](https://kometatype.com/): Estúdio independente de fontes de catálogo e sob medida, com discurso de fontes que a IA não inventaria. Útil para sans expressivas e posicionamento de marca.
+- [Letters From Sweden](https://lettersfromsweden.se/): Fundição sueca com fontes de catálogo e encomenda, como a Markelius Sans, inspirada em desenhos de arquivo. Útil para tipos com história local e recursos OpenType.
+- [Lineto](https://lineto.com/): Fundição com tipos influentes no design gráfico contemporâneo, como a LL Medium. Útil para sans suíças e apresentações de fontes em forma de projeto interativo.
+
+## Arquivos e ferramentas
+
+- [Another Graphic](https://anothergraphic.org/): Arquivo de design gráfico focado no tratamento tipográfico, com publicação própria. Útil para buscar cartazes, layouts e composições com letras.
+- [Arabic Design Archive](https://arabicdesignarchive.com/): Instituição sem fins lucrativos sobre cultura visual árabe, com coleção, textos, glossário e perfis. Útil para história do design árabe e para ampliar referências além do eixo ocidental.
+- [Archivio Grafica Italiana](http://www.archiviograficaitaliana.com/): Arquivo digital dedicado à herança do design gráfico italiano, com trabalhos para marcas como Olivetti e Casabella. Útil para modernismo italiano e autores como Vignelli.
+- [Design Reviewed](https://designreviewed.com/): Arquivo independente com mais de 10 mil peças digitalizadas e 500 perfis de designers, cobrindo 150 anos. Útil para pesquisa histórica com fonte visual.
+- [Easing Graphs](https://www.easing.dev/): Coleção de curvas de animação, incluindo cúbicas e de mola, com editor para criar novas. Útil para escolher o easing de transições e microinterações.
+- [Font Review Journal](http://fontreviewjournal.com/): Resenhas detalhadas de fontes, como Windsor, Aperçu e Untitled Sans, por Bethany Heck. Útil para justificar escolhas tipográficas e aprender a analisar fontes.
+- [Generativ Design](https://www.generativ.design/): Experimentos interativos de design generativo, como linhas radiais, grades de setas e tramas, com parâmetros ajustáveis. Útil para criar padrões e grafismos.
+- [HEAD](https://htmlhead.dev/): Guia de Josh Buchea sobre os elementos do head em HTML: meta tags, ícones, redes sociais e navegadores. Útil como checklist técnico de SEO e compartilhamento.
+- [Learn CSS Grid](http://learncssgrid.com/): Guia de Jonathan Suh que ensina CSS Grid do básico às áreas nomeadas, com exemplos visuais. Útil como consulta rápida para implementar layouts em duas dimensões.
+- [RAL Color Chart](https://www.ralcolorchart.com/ral-classic): Tabela das cores RAL Classic, com códigos e contexto histórico do padrão alemão. Não é o site oficial da RAL. Útil para especificar cor em pintura, sinalização e produto.
+- [Re:collection](https://recollection.com.au/): Arquivo do design gráfico australiano de 1960 a 1990, com peças e biografias. Útil para modernismo australiano e estrutura de arquivo histórico.
+- [Space Exploration Logo Archive](https://spaceexplorationlogoarchive.webflow.io/): Arquivo de logos da exploração espacial de 1942 a 2023: agências, missões, empresas e ficção científica. Útil para símbolos, insígnias e marcas técnicas.
+- [UI Style Guides](https://aresluna.org/ui-style-guides): Coleção de Marcin Wichary com guias de interface de várias empresas, dos anos 1980 até hoje. Útil para história da interface e para fundamentar padrões de UI.
+- [Whole Earth Index](https://wholeearth.info/): Arquivo quase completo das publicações derivadas do Whole Earth Catalog, de Stewart Brand, entre 1968 e 2002. Útil para contracultura, design editorial denso e história da tecnologia.
+
+## Livros
+
+- [Bom Dia Boa Tarde Boa Noite](https://bomdiabooks.de/): Pequena editora independente formada por artistas, designers, autores e curadores. Útil para livros de artista e design editorial de arte.
+- [Books on Graphic Design](https://booksongraphicdesign.com/): Seleção independente de livros sobre design gráfico e tipografia. Útil para montar bibliografia e achar leituras de teoria e história.
+- [Clube do Livro do Design](https://clubedolivro.design/): Editora e loja brasileira de livros de design gráfico em português, com cursos. Útil para bibliografia em português e traduções de obras de referência.
+- [Counter-Print](https://www.counter-print.co.uk/): Editora e loja online de livros novos e antigos de arte, design e ilustração, com papelaria. Útil para achar livros sobre logos, marcas e cultura visual.
+- [ll'Editions](https://lleditions.se/): Editora de livros e edições com artistas, com seleção de livros raros. Útil para publicação de arte e objeto editorial.
+- [Standards Manual](https://standardsmanual.com/): Editora de Nova York que preserva artefatos da história do design, como o manual gráfico da NASA. Útil para estudar manuais de identidade clássicos.
+- [Ubu Editora](http://www.ubueditora.com.br/): Editora brasileira de antropologia, psicanálise, filosofia, arquitetura, artes, design e literatura. Útil para repertório crítico em português e projeto gráfico de livros.
+- [Unit Editions](https://www.uniteditions.com/): Editora independente de livros sobre design gráfico e cultura visual, com títulos sobre Lance Wyman e Ken Garland. Útil para monografias de designers e processos de identidade.
+
+## Lojas
+
+- [Actual Source](https://actualsource.org/): Editora, marca e livraria americana que lança livros, fontes, roupas e objetos com artistas e designers. Útil para marca autoral e loja com linguagem editorial.
+- [Curated Supply](https://www.curated.supply/): Curadoria de produtos bem desenhados para casa, trabalho e vida, com newsletter semanal. Útil para referência de produto e formato de diretório com newsletter.
+- [HeyShop](https://heyshop.es/): Loja do estúdio Hey, de Barcelona, com impressos e objetos gráficos. Útil para ilustração geométrica, cor e produtos derivados de um estúdio.
+- [Kristina Krogh](https://www.kkca.dk/): Artista visual dinamarquesa que vende obras originais, relevos e edições. Útil para composição abstrata, textura de papel e site de artista com loja.
+- [North East](https://www.northeastshop.com/): Livraria online de Tóquio dedicada a design gráfico, arte e fotografia, de publicações pessoais a catálogos de museu. Site em japonês. Útil para achar livros visuais raros.
+
+## Artigos
+
+- [2019 Year in Review](https://2019.area17.com/): Retrospectiva de 2019 da agência AREA 17 em formato de site. Útil para relatórios anuais, narrativa em página única e tipografia em grande escala.
+- [Creating a brand to serve](https://medium.com/rekkiapp/creating-a-brand-to-serve-1b7fc84c55fa): Artigo no Medium da Rekki sobre a criação da sua marca. O Medium bloqueou a leitura automática, então o conteúdo não foi conferido. Leia antes de citar.
+- [Design Techniques](https://guides.area17.com/design-techniques): Guia público da AREA 17 sobre suas técnicas de design, com tópicos como grid, desenho, fontes e exportação. Útil para processo de equipe e padronização de arquivos.
+- [Web design as architecture](http://www--arc.com/): Ensaio em um único documento HTML que trata o design digital como arquitetura psicológica. Útil para argumentos conceituais sobre sites como lugares.

@@ -1,0 +1,674 @@
+[
+  {
+    "nome": "032c",
+    "url": "https://032c.com/",
+    "categoria": "Sites",
+    "contexto": "Revista e marca de moda de Berlim, com loja, rádio e edições impressas. Útil para estudar direção de arte editorial agressiva e como uma revista vira marca.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/032c-com.jpg"
+  },
+  {
+    "nome": "3 & 7",
+    "url": "https://www.3and7.com/",
+    "categoria": "Sites",
+    "contexto": "Produtora de conteúdo para celular, TV e cinema, com três diretores. Útil como exemplo de site de produtora reduzido a nomes e contato em tipografia grande.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/3and7-com.jpg"
+  },
+  {
+    "nome": "Aesop",
+    "url": "https://www.aesop.com/",
+    "categoria": "Sites",
+    "contexto": "Marca australiana de cuidados com pele, cabelo e corpo. Útil para e-commerce sóbrio, paleta terrosa e texto de produto cuidadoso.",
+    "captura": null
+  },
+  {
+    "nome": "AGI",
+    "url": "http://a-g-i.org/",
+    "categoria": "Sites",
+    "contexto": "Alliance Graphique Internationale, associação que reúne designers gráficos de destaque no mundo, com acervo de milhares de trabalhos dos membros. Útil para pesquisar autores e história do design gráfico.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/a-g-i-org.jpg"
+  },
+  {
+    "nome": "AIAIAI Audio",
+    "url": "https://aiaiai.audio/",
+    "categoria": "Sites",
+    "contexto": "Marca dinamarquesa de equipamentos de áudio e fones para músicos e DJs, com edições em colaboração. Útil para e-commerce de produto técnico, linguagem modular e parcerias de marca.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/aiaiai-audio.jpg"
+  },
+  {
+    "nome": "André Corboz",
+    "url": "https://andrecorboz.usi.ch/",
+    "categoria": "Sites",
+    "contexto": "Base de dados sobre o historiador André Corboz (1928–2012), com imagens, temas e linha do tempo, ligada a uma exposição. Útil para navegação de acervos e projetos culturais.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/andrecorboz-usi-ch.jpg"
+  },
+  {
+    "nome": "ATIO Studio",
+    "url": "https://atio.studio/",
+    "categoria": "Sites",
+    "contexto": "Estúdio de Bérgamo, Itália, que cria sistemas visuais para identidade, web, exposições e conteúdo digital. Útil para portfólio com tipografia em escala máxima.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/atio-studio.jpg"
+  },
+  {
+    "nome": "Beings",
+    "url": "https://beings.co/",
+    "categoria": "Sites",
+    "contexto": "Diretório para descobrir e escalar talentos racializados, LGBTQIA+ e com deficiência da Nova Zelândia. Útil para diretórios de pessoas, seleção de favoritos e design com foco em representação.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/beings-co.jpg"
+  },
+  {
+    "nome": "Ben Kicic",
+    "url": "https://www.benkicic.com/",
+    "categoria": "Sites",
+    "contexto": "Estúdio de Nova York que pesquisa e cria objetos e interiores, fundado em 2017. Útil para portfólio de mobiliário, fotografia de produto e layout silencioso.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/benkicic-com.jpg"
+  },
+  {
+    "nome": "Canada Modern",
+    "url": "http://www.canadamodern.org/",
+    "categoria": "Sites",
+    "contexto": "Arquivo do design gráfico modernista canadense de 1960 a 1985, criado por Blair Thomson. Útil para pesquisar marcas e símbolos modernistas e para estruturar acervos.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/canadamodern-org.jpg"
+  },
+  {
+    "nome": "dasprogramm",
+    "url": "http://www.dasprogramm.co.uk/",
+    "categoria": "Sites",
+    "contexto": "Site especializado nos produtos de Dieter Rams para Braun e Vitsœ, com arquivo e conteúdo histórico. Útil para referência de design industrial funcionalista.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/dasprogramm-co-uk.jpg"
+  },
+  {
+    "nome": "Diplomats",
+    "url": "https://diplomats.tv/",
+    "categoria": "Sites",
+    "contexto": "Produtora criativa de Paris que representa diretores. Útil para site de elenco baseado em listas, com tipografia como interface.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/diplomats-tv.jpg"
+  },
+  {
+    "nome": "Everyday Needs",
+    "url": "https://www.everyday-needs.com/",
+    "categoria": "Sites",
+    "contexto": "Loja online com curadoria de objetos para casa e uma seção sobre quem os faz. Útil para e-commerce de curadoria e para unir produto e conteúdo editorial.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/everyday-needs-com.jpg"
+  },
+  {
+    "nome": "GT America",
+    "url": "http://gt-america.com/",
+    "categoria": "Sites",
+    "contexto": "Minisite da fonte GT America, da Grilli Type, que une góticas americanas e grotescas europeias. Útil para apresentação de fonte, testador de tipos e narrativa visual de produto.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/gt-america-com.jpg"
+  },
+  {
+    "nome": "Jacquemus",
+    "url": "https://www.jacquemus.com/",
+    "categoria": "Sites",
+    "contexto": "Marca de moda francesa criada por Simon Porte Jacquemus. Útil para e-commerce de moda, direção de arte solar e imagem de campanha.",
+    "captura": null
+  },
+  {
+    "nome": "&Walsh",
+    "url": "https://andwalsh.com/",
+    "categoria": "Estúdios",
+    "contexto": "Agência criativa de Nova York focada em estratégia de marca, direção de arte e produção. Útil para identidades coloridas e expressivas e embalagens com personalidade.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/andwalsh-com.jpg"
+  },
+  {
+    "nome": "1/1 Studio",
+    "url": "https://1of1studio.com/",
+    "categoria": "Estúdios",
+    "contexto": "Estúdio de identidade de marca, impressos, embalagem, web e direção criativa. Útil para portfólio em formato de índice, com estética de planilha.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/1of1studio-com.jpg"
+  },
+  {
+    "nome": "25AH",
+    "url": "https://www.25ah.se/",
+    "categoria": "Estúdios",
+    "contexto": "Twenty-Five Art House, agência que usa estratégia comercial como base para design pouco convencional. Útil para embalagem, identidade cultural e cases com imagem em tela cheia.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/25ah-se.jpg"
+  },
+  {
+    "nome": "Accept & Proceed",
+    "url": "https://acceptandproceed.com/",
+    "categoria": "Estúdios",
+    "contexto": "Agência de design que trabalha marcas a partir do que elas fazem, com clientes como Vans e IBM. Útil para posicionamento com propósito e visualização de temas complexos.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/acceptandproceed-com.jpg"
+  },
+  {
+    "nome": "Anagrama",
+    "url": "http://www.anagrama.com/",
+    "categoria": "Estúdios",
+    "contexto": "Escritório da Cidade do México que une branding, arquitetura e software. Útil para marcas aplicadas a espaços comerciais e sistemas gráficos completos.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/anagrama-com.jpg"
+  },
+  {
+    "nome": "Antinomy",
+    "url": "https://antinomy.studio/",
+    "categoria": "Estúdios",
+    "contexto": "Estúdio independente fundado em 2019 que cria marcas contemporâneas, com trabalho para a i-D. Útil para marcas de cultura e mídia e apresentação de cases.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/antinomy-studio.jpg"
+  },
+  {
+    "nome": "Aparelho Studio",
+    "url": "https://aparelho.studio/",
+    "categoria": "Estúdios",
+    "contexto": "Estúdio de design e estratégia que trata marcas como interfaces, unindo experimentação e tecnologia. Site também em português. Útil para marca digital e interação experimental.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/aparelho-studio.jpg"
+  },
+  {
+    "nome": "AREA 17",
+    "url": "https://area17.com/",
+    "categoria": "Estúdios",
+    "contexto": "Agência de marca, experiência e tecnologia para grandes organizações. Útil para produtos digitais institucionais, sistemas de design e sites culturais de grande porte.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/area17-com.jpg"
+  },
+  {
+    "nome": "B.A.M.",
+    "url": "https://bamlondon.com/",
+    "categoria": "Estúdios",
+    "contexto": "Agência de direção criativa de Lee Belcher e David McKendrick, com olhar editorial para marcas, livros e campanhas. Clientes como White Cube e Mulberry. Útil para luxo, arte e fotografia.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/bamlondon-com.jpg"
+  },
+  {
+    "nome": "Bielke&Yang",
+    "url": "http://bielkeyang.com/",
+    "categoria": "Estúdios",
+    "contexto": "Escritório de Oslo especializado em identidade e construção de marca. Site em norueguês e inglês. Útil para branding escandinavo e para explicar método e valor do design.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/bielkeyang-com.jpg"
+  },
+  {
+    "nome": "Bleed",
+    "url": "http://bleed.com/",
+    "categoria": "Estúdios",
+    "contexto": "Estúdio escandinavo de marcas, produtos digitais e espaços. Útil para identidades com sistema forte e sites com tipografia em repetição.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/bleed-com.jpg"
+  },
+  {
+    "nome": "Bruch",
+    "url": "https://studiobruch.com/",
+    "categoria": "Estúdios",
+    "contexto": "Estúdio austríaco, ativo desde 2014, que cria marcas para produtos, hotéis e instituições. Útil para identidade de hospitalidade e embalagem com acabamento gráfico.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/studiobruch-com.jpg"
+  },
+  {
+    "nome": "Buck",
+    "url": "https://www.buck.co/",
+    "categoria": "Estúdios",
+    "contexto": "Empresa criativa global de arte, design e tecnologia, conhecida por animação. Útil para motion design, ilustração e narrativa de marca em movimento.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/buck-co.jpg"
+  },
+  {
+    "nome": "Build",
+    "url": "http://studio.build/",
+    "categoria": "Estúdios",
+    "contexto": "Agência de branding premiada, voltada a narrativas visuais fortes, com cases e uma seção de sobras de processo. Útil para identidade de base tipográfica e rigor modernista.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/studio-build.jpg"
+  },
+  {
+    "nome": "Bureau Borsche",
+    "url": "https://bureauborsche.com/",
+    "categoria": "Estúdios",
+    "contexto": "Estúdio com trabalhos para 032c, Balenciaga, Ópera Estatal da Baviera e o clube Athens Kallithea. Útil para editorial, moda, cultura e design de camisas de futebol.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/bureauborsche-com.jpg"
+  },
+  {
+    "nome": "Bürocratik",
+    "url": "http://www.burocratik.com/",
+    "categoria": "Estúdios",
+    "contexto": "Estúdio digital e de branding, hoje chamado Büro, com cerca de duas décadas de trabalho. Útil para sites imersivos, animação de interface e acabamento de interação.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/burocratik-com.jpg"
+  },
+  {
+    "nome": "Campos",
+    "url": "https://campo.design/",
+    "categoria": "Estúdios",
+    "contexto": "Estúdio gráfico de São Paulo, também chamado Campo, que atende instituições culturais, artistas e editoras, como o MASP. Útil para catálogos de arte e design cultural brasileiro.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/campo-design.jpg"
+  },
+  {
+    "nome": "Carne",
+    "url": "http://carne.work/",
+    "categoria": "Estúdios",
+    "contexto": "Site do Carne Kids que é só uma lista datada de links de trabalhos. Útil como exemplo de portfólio bruto, sem layout, próximo de um arquivo de texto.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/carne-work.jpg"
+  },
+  {
+    "nome": "A. A. Trabucco-Campos",
+    "url": "https://trabuc.co/",
+    "categoria": "Designers",
+    "contexto": "Sócio do Pentagram e cofundador da editora Vernacular. Trabalha com identidade, tipografia sob medida e editorial, além de IA. Útil para marcas construídas a partir de letras.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/trabuc-co.jpg"
+  },
+  {
+    "nome": "Adam Ho",
+    "url": "https://www.adamho.com/",
+    "categoria": "Designers",
+    "contexto": "Designer do Queens, Nova York, com prática em identidades generativas e intuitivas. O site funciona como um jogo, com níveis e experiência. Útil para portfólio lúdico e sistemas generativos.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/adamho-com.jpg"
+  },
+  {
+    "nome": "Adriel Nunes",
+    "url": "https://adrielnunes.com/",
+    "categoria": "Designers",
+    "contexto": "Portfólio pessoal do designer Adriel Nunes. A página abriu em branco na leitura automática, então o conteúdo não foi conferido. Visite antes de citar.",
+    "captura": null
+  },
+  {
+    "nome": "Alex Hunting",
+    "url": "https://alexhunting.studio/",
+    "categoria": "Designers",
+    "contexto": "Estúdio editorial cujo fundador é membro da AGI, premiado por revistas como YCN e Footnote. Útil para design de revistas, grids editoriais e capas.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/alexhunting-studio.jpg"
+  },
+  {
+    "nome": "Andrea Arqués",
+    "url": "https://andreaarques.com/",
+    "categoria": "Designers",
+    "contexto": "Diretora criativa especializada em liderar equipes de marca dentro de empresas. Site em espanhol e inglês. Útil para branding interno e portfólio que explica liderança, não só peças.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/andreaarques-com.jpg"
+  },
+  {
+    "nome": "Arthur Petrillo",
+    "url": "https://petrillo.studio/",
+    "categoria": "Designers",
+    "contexto": "Portfólio do designer Arthur Petrillo, com abertura em vermelho e preto que funciona como relógio e data em tipografia enorme. Útil para página inicial interativa e uso radical de poucas cores.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/petrillo-studio.jpg"
+  },
+  {
+    "nome": "Ben Pieratt",
+    "url": "http://pieratt.com/",
+    "categoria": "Designers",
+    "contexto": "Designer que ajuda fundadores a condensar ideias em nomes e símbolos e levá-los ao produto. Útil para marcas de startups de tecnologia, naming e metáforas de produto.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/pieratt-com.jpg"
+  },
+  {
+    "nome": "Bessa",
+    "url": "http://www.rafaelbessa.com/",
+    "categoria": "Designers",
+    "contexto": "Rafael Bessa, designer e diretor de arte brasileiro em Nova York, com trabalhos para Google, Meta, PayPal e Nike. Útil para marca de tecnologia, ilustração e 3D.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/rafaelbessa-com.jpg"
+  },
+  {
+    "nome": "Bethany Heck",
+    "url": "https://heckhouse.com/",
+    "categoria": "Designers",
+    "contexto": "Portfólio com cases de Tumblr, Medium, Vox Media e Power BI, além de textos sobre tipografia. Autora do Font Review Journal. Útil para tipografia como estrutura e cases bem escritos.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/heckhouse-com.jpg"
+  },
+  {
+    "nome": "Bittar",
+    "url": "https://www.bittar.work/",
+    "categoria": "Designers",
+    "contexto": "Fernando Bittar, diretor criativo na BUCK com mais de 20 anos de experiência em publicidade, marca e animação. Útil para direção criativa em motion e portfólio centrado em texto.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/bittar-work.jpg"
+  },
+  {
+    "nome": "Brodie Kaman",
+    "url": "http://brodiekaman.com/",
+    "categoria": "Designers",
+    "contexto": "Designer de capas de disco e identidade musical, com trabalhos para Lady Gaga, FKA Twigs e Don Toliver. Útil para design de música, lettering e texturas.",
+    "captura": null
+  },
+  {
+    "nome": "Caio Orio",
+    "url": "https://c-orio.com/",
+    "categoria": "Designers",
+    "contexto": "Designer visual em Londres, com projetos como o rebranding da Wise e trabalhos para IBM. Útil para marca em produto digital e ilustração.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/c-orio-com.jpg"
+  },
+  {
+    "nome": "Chloe Scheffe",
+    "url": "http://chloescheffe.com/",
+    "categoria": "Designers",
+    "contexto": "Designer e diretora de arte, com projetos editoriais e de marca listados em tabela por título, tipo e cliente. Útil para design editorial e portfólio em formato de índice.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/chloescheffe-com.jpg"
+  },
+  {
+    "nome": "Danilo Rodrigues",
+    "url": "http://danilorodrigues.com/",
+    "categoria": "Designers",
+    "contexto": "Designer visual sênior com mais de 16 anos em design systems e branding, para clientes como Puma, Meta e Google. Útil para apresentar sistemas de design em portfólio.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/danilorodrigues-com.jpg"
+  },
+  {
+    "nome": "David Rudnick",
+    "url": "http://davidrudnick.org/",
+    "categoria": "Designers",
+    "contexto": "Designer que dirige o terrain, estúdio de design e pesquisa em Gante, Bélgica, para onde este endereço leva. Útil para tipografia expressiva, cultura musical e design gráfico autoral.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/davidrudnick-org.jpg"
+  },
+  {
+    "nome": "Delcan & Company",
+    "url": "https://www.delcan.co/",
+    "categoria": "Designers",
+    "contexto": "Estúdio de Pablo Delcan, designer e diretor de arte, com ilustração editorial, capas de livro e loja própria. Útil para conceito visual sintético e capas.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/delcan-co.jpg"
+  },
+  {
+    "nome": "205TF",
+    "url": "http://www.205.tf/",
+    "categoria": "Tipografia",
+    "contexto": "Fundição francesa que publica fontes de designers independentes. Útil para escolher tipos autorais de tradição francesa e ver fontes em uso.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/205-tf.jpg"
+  },
+  {
+    "nome": "A2-TYPE",
+    "url": "https://www.a2-type.co.uk/",
+    "categoria": "Tipografia",
+    "contexto": "Fundição do estúdio londrino A2/SW/HK, com fontes de catálogo e sob medida. Útil para tipografia de marca aplicada a telas, impressos e sinalização.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/a2-type-co-uk.jpg"
+  },
+  {
+    "nome": "Blackletra",
+    "url": "https://blackletra.com/",
+    "categoria": "Tipografia",
+    "contexto": "Fundição de São Paulo criada por Daniel Sabino em 2012, com fontes, letterings e logotipos. Útil para tipografia brasileira contemporânea.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/blackletra-com.jpg"
+  },
+  {
+    "nome": "Bold Monday",
+    "url": "https://www.boldmonday.com/",
+    "categoria": "Tipografia",
+    "contexto": "Fundição independente com espírito de gravadora indie e catálogo que inclui escritas como árabe e tailandês. Útil para famílias extensas e projetos multilíngues.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/boldmonday-com.jpg"
+  },
+  {
+    "nome": "Commercial Type",
+    "url": "https://commercialtype.com/",
+    "categoria": "Tipografia",
+    "contexto": "Fundição com tipos de raiz histórica, para catálogo e encomenda. Útil para projetos editoriais e para entender licenciamento com pagamento único.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/commercialtype-com.jpg"
+  },
+  {
+    "nome": "Dalton Maag",
+    "url": "https://www.daltonmaag.com/",
+    "categoria": "Tipografia",
+    "contexto": "Estúdio de tipografia fundado em 1991 que faz fontes corporativas, licenciamento e refino de logotipos. Útil para fontes exclusivas de marca em escala global.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/daltonmaag-com.jpg"
+  },
+  {
+    "nome": "Dinamo",
+    "url": "http://www.abcdinamo.com/",
+    "categoria": "Tipografia",
+    "contexto": "Estúdio de tipos de Berlim, com fontes, software de design, pesquisa e consultoria. Útil para fontes variáveis, ferramentas tipográficas e site de fundição com personalidade.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/abcdinamo-com.jpg"
+  },
+  {
+    "nome": "Displaay",
+    "url": "http://displaay.net/",
+    "categoria": "Tipografia",
+    "contexto": "Fundição independente com fontes de catálogo e sob medida, forte em sem serifa e grotescas. Útil para escolher sans contemporâneas para marcas e interfaces.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/displaay-net.jpg"
+  },
+  {
+    "nome": "Extraset",
+    "url": "https://extraset.ch/",
+    "categoria": "Tipografia",
+    "contexto": "Fundição suíça de Genebra dirigida por membros de vários estúdios gráficos. Útil para fontes de tradição suíça criadas por designers gráficos.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/extraset-ch.jpg"
+  },
+  {
+    "nome": "F37",
+    "url": "https://f37.com/",
+    "categoria": "Tipografia",
+    "contexto": "Fundição premiada que cria fontes e logotipos para empresas, com filtros por estilo e escrita. Útil para tipos de marca e catálogo fácil de explorar.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/f37-com.jpg"
+  },
+  {
+    "nome": "Future Fonts",
+    "url": "https://www.futurefonts.com/",
+    "categoria": "Tipografia",
+    "contexto": "Plataforma que vende fontes ainda em desenvolvimento, de várias fundições. Útil para achar tipos experimentais cedo e como modelo de negócio de produto em versões.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/futurefonts-com.jpg"
+  },
+  {
+    "nome": "Grilli Type",
+    "url": "https://www.grillitype.com/",
+    "categoria": "Tipografia",
+    "contexto": "Fundição com fontes de estética contemporânea e tradição suíça, conhecida por minisites para cada fonte. Útil para sans versáteis e lançamento de produto digital.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/grillitype-com.jpg"
+  },
+  {
+    "nome": "Klim Type Foundry",
+    "url": "https://klim.co.nz/",
+    "categoria": "Tipografia",
+    "contexto": "Estúdio de Kris Sowersby em Wellington, Nova Zelândia, com fontes como Founders Grotesk e Martina Plantijn. Útil para tipos de texto e marca e ensaios sobre o processo de criação.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/klim-co-nz.jpg"
+  },
+  {
+    "nome": "Kometa",
+    "url": "https://kometatype.com/",
+    "categoria": "Tipografia",
+    "contexto": "Estúdio independente de fontes de catálogo e sob medida, com discurso de fontes que a IA não inventaria. Útil para sans expressivas e posicionamento de marca.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/kometatype-com.jpg"
+  },
+  {
+    "nome": "Letters From Sweden",
+    "url": "https://lettersfromsweden.se/",
+    "categoria": "Tipografia",
+    "contexto": "Fundição sueca com fontes de catálogo e encomenda, como a Markelius Sans, inspirada em desenhos de arquivo. Útil para tipos com história local e recursos OpenType.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/lettersfromsweden-se.jpg"
+  },
+  {
+    "nome": "Lineto",
+    "url": "https://lineto.com/",
+    "categoria": "Tipografia",
+    "contexto": "Fundição com tipos influentes no design gráfico contemporâneo, como a LL Medium. Útil para sans suíças e apresentações de fontes em forma de projeto interativo.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/lineto-com.jpg"
+  },
+  {
+    "nome": "Another Graphic",
+    "url": "https://anothergraphic.org/",
+    "categoria": "Arquivos e ferramentas",
+    "contexto": "Arquivo de design gráfico focado no tratamento tipográfico, com publicação própria. Útil para buscar cartazes, layouts e composições com letras.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/anothergraphic-org.jpg"
+  },
+  {
+    "nome": "Arabic Design Archive",
+    "url": "https://arabicdesignarchive.com/",
+    "categoria": "Arquivos e ferramentas",
+    "contexto": "Instituição sem fins lucrativos sobre cultura visual árabe, com coleção, textos, glossário e perfis. Útil para história do design árabe e para ampliar referências além do eixo ocidental.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/arabicdesignarchive-com.jpg"
+  },
+  {
+    "nome": "Archivio Grafica Italiana",
+    "url": "http://www.archiviograficaitaliana.com/",
+    "categoria": "Arquivos e ferramentas",
+    "contexto": "Arquivo digital dedicado à herança do design gráfico italiano, com trabalhos para marcas como Olivetti e Casabella. Útil para modernismo italiano e autores como Vignelli.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/archiviograficaitaliana-com.jpg"
+  },
+  {
+    "nome": "Design Reviewed",
+    "url": "https://designreviewed.com/",
+    "categoria": "Arquivos e ferramentas",
+    "contexto": "Arquivo independente com mais de 10 mil peças digitalizadas e 500 perfis de designers, cobrindo 150 anos. Útil para pesquisa histórica com fonte visual.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/designreviewed-com.jpg"
+  },
+  {
+    "nome": "Easing Graphs",
+    "url": "https://www.easing.dev/",
+    "categoria": "Arquivos e ferramentas",
+    "contexto": "Coleção de curvas de animação, incluindo cúbicas e de mola, com editor para criar novas. Útil para escolher o easing de transições e microinterações.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/easing-dev.jpg"
+  },
+  {
+    "nome": "Font Review Journal",
+    "url": "http://fontreviewjournal.com/",
+    "categoria": "Arquivos e ferramentas",
+    "contexto": "Resenhas detalhadas de fontes, como Windsor, Aperçu e Untitled Sans, por Bethany Heck. Útil para justificar escolhas tipográficas e aprender a analisar fontes.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/fontreviewjournal-com.jpg"
+  },
+  {
+    "nome": "Generativ Design",
+    "url": "https://www.generativ.design/",
+    "categoria": "Arquivos e ferramentas",
+    "contexto": "Experimentos interativos de design generativo, como linhas radiais, grades de setas e tramas, com parâmetros ajustáveis. Útil para criar padrões e grafismos.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/generativ-design.jpg"
+  },
+  {
+    "nome": "HEAD",
+    "url": "https://htmlhead.dev/",
+    "categoria": "Arquivos e ferramentas",
+    "contexto": "Guia de Josh Buchea sobre os elementos do head em HTML: meta tags, ícones, redes sociais e navegadores. Útil como checklist técnico de SEO e compartilhamento.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/htmlhead-dev.jpg"
+  },
+  {
+    "nome": "Learn CSS Grid",
+    "url": "http://learncssgrid.com/",
+    "categoria": "Arquivos e ferramentas",
+    "contexto": "Guia de Jonathan Suh que ensina CSS Grid do básico às áreas nomeadas, com exemplos visuais. Útil como consulta rápida para implementar layouts em duas dimensões.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/learncssgrid-com.jpg"
+  },
+  {
+    "nome": "RAL Color Chart",
+    "url": "https://www.ralcolorchart.com/ral-classic",
+    "categoria": "Arquivos e ferramentas",
+    "contexto": "Tabela das cores RAL Classic, com códigos e contexto histórico do padrão alemão. Não é o site oficial da RAL. Útil para especificar cor em pintura, sinalização e produto.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/ralcolorchart-com-ral-classic.jpg"
+  },
+  {
+    "nome": "Re:collection",
+    "url": "https://recollection.com.au/",
+    "categoria": "Arquivos e ferramentas",
+    "contexto": "Arquivo do design gráfico australiano de 1960 a 1990, com peças e biografias. Útil para modernismo australiano e estrutura de arquivo histórico.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/recollection-com-au.jpg"
+  },
+  {
+    "nome": "Space Exploration Logo Archive",
+    "url": "https://spaceexplorationlogoarchive.webflow.io/",
+    "categoria": "Arquivos e ferramentas",
+    "contexto": "Arquivo de logos da exploração espacial de 1942 a 2023: agências, missões, empresas e ficção científica. Útil para símbolos, insígnias e marcas técnicas.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/spaceexplorationlogoarchive-webflow-io.jpg"
+  },
+  {
+    "nome": "UI Style Guides",
+    "url": "https://aresluna.org/ui-style-guides",
+    "categoria": "Arquivos e ferramentas",
+    "contexto": "Coleção de Marcin Wichary com guias de interface de várias empresas, dos anos 1980 até hoje. Útil para história da interface e para fundamentar padrões de UI.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/aresluna-org-ui-style-guides.jpg"
+  },
+  {
+    "nome": "Whole Earth Index",
+    "url": "https://wholeearth.info/",
+    "categoria": "Arquivos e ferramentas",
+    "contexto": "Arquivo quase completo das publicações derivadas do Whole Earth Catalog, de Stewart Brand, entre 1968 e 2002. Útil para contracultura, design editorial denso e história da tecnologia.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/wholeearth-info.jpg"
+  },
+  {
+    "nome": "Bom Dia Boa Tarde Boa Noite",
+    "url": "https://bomdiabooks.de/",
+    "categoria": "Livros",
+    "contexto": "Pequena editora independente formada por artistas, designers, autores e curadores. Útil para livros de artista e design editorial de arte.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/bomdiabooks-de.jpg"
+  },
+  {
+    "nome": "Books on Graphic Design",
+    "url": "https://booksongraphicdesign.com/",
+    "categoria": "Livros",
+    "contexto": "Seleção independente de livros sobre design gráfico e tipografia. Útil para montar bibliografia e achar leituras de teoria e história.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/booksongraphicdesign-com.jpg"
+  },
+  {
+    "nome": "Clube do Livro do Design",
+    "url": "https://clubedolivro.design/",
+    "categoria": "Livros",
+    "contexto": "Editora e loja brasileira de livros de design gráfico em português, com cursos. Útil para bibliografia em português e traduções de obras de referência.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/clubedolivro-design.jpg"
+  },
+  {
+    "nome": "Counter-Print",
+    "url": "https://www.counter-print.co.uk/",
+    "categoria": "Livros",
+    "contexto": "Editora e loja online de livros novos e antigos de arte, design e ilustração, com papelaria. Útil para achar livros sobre logos, marcas e cultura visual.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/counter-print-co-uk.jpg"
+  },
+  {
+    "nome": "ll'Editions",
+    "url": "https://lleditions.se/",
+    "categoria": "Livros",
+    "contexto": "Editora de livros e edições com artistas, com seleção de livros raros. Útil para publicação de arte e objeto editorial.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/lleditions-se.jpg"
+  },
+  {
+    "nome": "Standards Manual",
+    "url": "https://standardsmanual.com/",
+    "categoria": "Livros",
+    "contexto": "Editora de Nova York que preserva artefatos da história do design, como o manual gráfico da NASA. Útil para estudar manuais de identidade clássicos.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/standardsmanual-com.jpg"
+  },
+  {
+    "nome": "Ubu Editora",
+    "url": "http://www.ubueditora.com.br/",
+    "categoria": "Livros",
+    "contexto": "Editora brasileira de antropologia, psicanálise, filosofia, arquitetura, artes, design e literatura. Útil para repertório crítico em português e projeto gráfico de livros.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/ubueditora-com-br.jpg"
+  },
+  {
+    "nome": "Unit Editions",
+    "url": "https://www.uniteditions.com/",
+    "categoria": "Livros",
+    "contexto": "Editora independente de livros sobre design gráfico e cultura visual, com títulos sobre Lance Wyman e Ken Garland. Útil para monografias de designers e processos de identidade.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/uniteditions-com.jpg"
+  },
+  {
+    "nome": "Actual Source",
+    "url": "https://actualsource.org/",
+    "categoria": "Lojas",
+    "contexto": "Editora, marca e livraria americana que lança livros, fontes, roupas e objetos com artistas e designers. Útil para marca autoral e loja com linguagem editorial.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/actualsource-org.jpg"
+  },
+  {
+    "nome": "Curated Supply",
+    "url": "https://www.curated.supply/",
+    "categoria": "Lojas",
+    "contexto": "Curadoria de produtos bem desenhados para casa, trabalho e vida, com newsletter semanal. Útil para referência de produto e formato de diretório com newsletter.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/curated-supply.jpg"
+  },
+  {
+    "nome": "HeyShop",
+    "url": "https://heyshop.es/",
+    "categoria": "Lojas",
+    "contexto": "Loja do estúdio Hey, de Barcelona, com impressos e objetos gráficos. Útil para ilustração geométrica, cor e produtos derivados de um estúdio.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/heyshop-es.jpg"
+  },
+  {
+    "nome": "Kristina Krogh",
+    "url": "https://www.kkca.dk/",
+    "categoria": "Lojas",
+    "contexto": "Artista visual dinamarquesa que vende obras originais, relevos e edições. Útil para composição abstrata, textura de papel e site de artista com loja.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/kkca-dk.jpg"
+  },
+  {
+    "nome": "North East",
+    "url": "https://www.northeastshop.com/",
+    "categoria": "Lojas",
+    "contexto": "Livraria online de Tóquio dedicada a design gráfico, arte e fotografia, de publicações pessoais a catálogos de museu. Site em japonês. Útil para achar livros visuais raros.",
+    "captura": null
+  },
+  {
+    "nome": "2019 Year in Review",
+    "url": "https://2019.area17.com/",
+    "categoria": "Artigos",
+    "contexto": "Retrospectiva de 2019 da agência AREA 17 em formato de site. Útil para relatórios anuais, narrativa em página única e tipografia em grande escala.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/2019-area17-com.jpg"
+  },
+  {
+    "nome": "Creating a brand to serve",
+    "url": "https://medium.com/rekkiapp/creating-a-brand-to-serve-1b7fc84c55fa",
+    "categoria": "Artigos",
+    "contexto": "Artigo no Medium da Rekki sobre a criação da sua marca. O Medium bloqueou a leitura automática, então o conteúdo não foi conferido. Leia antes de citar.",
+    "captura": null
+  },
+  {
+    "nome": "Design Techniques",
+    "url": "https://guides.area17.com/design-techniques",
+    "categoria": "Artigos",
+    "contexto": "Guia público da AREA 17 sobre suas técnicas de design, com tópicos como grid, desenho, fontes e exportação. Útil para processo de equipe e padronização de arquivos.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/guides-area17-com-design-techniques.jpg"
+  },
+  {
+    "nome": "Web design as architecture",
+    "url": "http://www--arc.com/",
+    "categoria": "Artigos",
+    "contexto": "Ensaio em um único documento HTML que trata o design digital como arquitetura psicológica. Útil para argumentos conceituais sobre sites como lugares.",
+    "captura": "https://caetanosevilla.github.io/gaveta/thumbs/www-arc-com.jpg"
+  }
+]

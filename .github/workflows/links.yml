@@ -1,0 +1,55 @@
+name: Links
+on:
+  issues:
+    types: [opened]
+  push:
+    branches: [main]
+    paths: [links.csv]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+
+concurrency:
+  group: links
+
+jobs:
+  atualizar:
+    # Issues de outras pessoas ficam abertas como sugestão.
+    if: github.event_name != 'issues' || (github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, 'Novo link:'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      ISSUE: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - id: add
+        if: github.event_name == 'issues'
+        run: node scripts/add-link.mjs
+      - run: npm run update
+      - name: Gravar e publicar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add links.csv links.json llms.txt thumbs
+          git diff --cached --quiet && exit 0
+          git commit -m "Atualizar links e miniaturas"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          gh api -X POST "repos/$GH_REPO/pages/builds"
+      - if: success() && github.event_name == 'issues'
+        run: gh issue close "$ISSUE" --comment "Link adicionado. Ele aparece no site em um ou dois minutos."
+      - if: failure() && github.event_name == 'issues'
+        env:
+          ERRO: ${{ steps.add.outputs.erro }}
+        run: gh issue comment "$ISSUE" --body "Não consegui adicionar este link. ${ERRO:-Veja o erro na aba Actions.}"

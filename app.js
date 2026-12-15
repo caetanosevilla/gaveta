@@ -1,7 +1,9 @@
-import { parseLinks, slug } from './links.js';
+import { makeLine, parseLinks, slug } from './links.js';
 
 // Cores das abas, na ordem em que as categorias aparecem no links.csv.
 const COLORS = ['#ff7a50', '#ffc02e', '#8fb4ff', '#ff9ecb', '#62cf9b', '#c9a6ff', '#f2e24b', '#7fd6e8'];
+
+const REPO = 'caetanosevilla/gaveta';
 
 const $ = s => document.querySelector(s);
 const nav = $('nav'), grid = $('#grade'), empty = $('#vazio'), search = $('#busca');
@@ -20,7 +22,7 @@ function card(l) {
   img.src = l.thumb;
   photo.append(img);
   return el('li', {}, el('a', { href: l.url, target: '_blank', rel: 'noopener' },
-    photo, el('strong', { textContent: l.name }), el('small', { textContent: l.domain })));
+    photo, el('strong', { textContent: l.name }), el('small', { textContent: l.domain }), el('p', { textContent: l.context })));
 }
 
 try {
@@ -44,7 +46,7 @@ try {
     const tab = (!q && tabs.find(t => t.id === location.hash.slice(1))) || tabs[0];
     for (const t of tabs) t === tab ? t.a.setAttribute('aria-current', 'page') : t.a.removeAttribute('aria-current');
     document.documentElement.style.setProperty('--tab', tab.color);
-    shown = links.filter(l => (tab.id === '' || l.category === tab.name) && fold(`${l.name} ${l.domain}`).includes(q));
+    shown = links.filter(l => (tab.id === '' || l.category === tab.name) && fold(`${l.name} ${l.domain} ${l.category} ${l.context}`).includes(q));
     grid.replaceChildren(...shown.map(card));
     empty.hidden = shown.length > 0;
     empty.textContent = shown.length ? '' : `Nada encontrado com “${search.value.trim()}”.`;
@@ -57,6 +59,29 @@ try {
     if (shown.length) open(shown[Math.floor(Math.random() * shown.length)].url, '_blank', 'noopener');
   });
   render();
+
+  // O formulário abre uma issue preenchida; .github/workflows/links.yml grava o link.
+  const dialog = $('#novo'), form = $('#novo form'), f = form.elements, error = $('#erro');
+  f.categoria.append(...cats.map(c => new Option(c)), new Option('Nova categoria…', ''));
+  const toggleNew = () => { $('#outra').hidden = f.categoria.value !== ''; f.outra.required = f.categoria.value === ''; };
+  f.categoria.addEventListener('change', toggleNew);
+  $('#adicionar').addEventListener('click', () => {
+    form.reset();
+    error.textContent = '';
+    f.categoria.value = tabs.find(t => t.id && t.id === location.hash.slice(1))?.name ?? cats[0];
+    toggleNew();
+    dialog.showModal();
+  });
+  $('#cancelar').addEventListener('click', () => dialog.close());
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    try {
+      const l = makeLine({ url: f.url.value, name: f.nome.value, category: f.categoria.value || f.outra.value, context: f.contexto.value }, links);
+      const q = new URLSearchParams({ title: `Novo link: ${l.name}`, body: `url: ${l.url}\nnome: ${l.name}\ncategoria: ${l.category}\ncontexto: ${l.context}` });
+      open(`https://github.com/${REPO}/issues/new?${q}`, '_blank', 'noopener');
+      dialog.close();
+    } catch (err) { error.textContent = err.message; }
+  });
 } catch (e) {
   console.error(e);
   empty.hidden = false;

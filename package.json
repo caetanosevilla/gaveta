@@ -4,7 +4,9 @@
   "type": "module",
   "scripts": {
     "dev": "python3 -m http.server 4173",
-    "thumbs": "node scripts/thumbs.mjs"
+    "thumbs": "node scripts/thumbs.mjs",
+    "agents": "node scripts/agents.mjs",
+    "update": "npm run thumbs && npm run agents"
   },
   "devDependencies": {
     "playwright-core": "^1.66.0"

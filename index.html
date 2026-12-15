@@ -6,6 +6,8 @@
 <title>Gaveta</title>
 <meta name="description" content="Referências de design guardadas por categoria: sites, estúdios, designers, tipografia, livros e mais.">
 <meta name="theme-color" content="#f3f1f4">
+<link rel="alternate" type="text/markdown" title="Versão para agentes" href="llms.txt">
+<link rel="alternate" type="application/json" href="links.json">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M3 6h12l3 5h11v16H3z' fill='%23ff6a3d'/%3E%3C/svg%3E">
 <link rel="preload" href="fonts/instrument-sans-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
@@ -15,8 +17,9 @@
 <header>
   <h1><a href="#">Gaveta</a></h1>
   <div class="tools">
-    <input id="busca" type="search" placeholder="Buscar" aria-label="Buscar por nome ou domínio" autocomplete="off">
-    <button id="sorteio" type="button">Abrir um ao acaso</button>
+    <input id="busca" type="search" placeholder="Buscar" aria-label="Buscar por nome, domínio ou contexto" autocomplete="off">
+    <button id="sorteio" class="leve" type="button">Abrir um ao acaso</button>
+    <button id="adicionar" type="button">Adicionar link</button>
   </div>
 </header>
 <nav aria-label="Categorias"></nav>
@@ -24,7 +27,20 @@
   <ul id="grade"></ul>
   <p id="vazio" role="status" hidden></p>
   <noscript>Esta página precisa de JavaScript. A lista completa está em <a href="links.csv">links.csv</a>.</noscript>
-  <footer>Seleção inicial feita a partir do <a href="https://re-mind.danilocampos.cc/" target="_blank" rel="noopener">Re–mind</a>, de Danilo Campos.</footer>
+  <footer>Seleção inicial feita a partir do <a href="https://re-mind.danilocampos.cc/" target="_blank" rel="noopener">Re–mind</a>, de Danilo Campos. Para agentes: <a href="llms.txt">llms.txt</a> e <a href="links.json">links.json</a>.</footer>
 </main>
+<dialog id="novo" aria-labelledby="novo-titulo">
+  <form>
+    <h2 id="novo-titulo">Adicionar link</h2>
+    <label>Endereço <input name="url" type="text" inputmode="url" placeholder="exemplo.com" autocomplete="off" required></label>
+    <label>Nome <input name="nome" autocomplete="off" maxlength="80" required></label>
+    <label>Categoria <select name="categoria"></select></label>
+    <label id="outra" hidden>Nome da nova categoria <input name="outra" autocomplete="off" maxlength="40"></label>
+    <label>Contexto <textarea name="contexto" rows="4" maxlength="600" placeholder="O que é e para que serve como referência" required></textarea></label>
+    <p id="erro" role="alert"></p>
+    <p class="nota">O GitHub vai abrir com tudo preenchido. Confirme em “Create” e o link entra no site em alguns minutos. Links enviados por outras pessoas ficam lá como sugestão.</p>
+    <div class="acoes"><button type="button" class="leve" id="cancelar">Cancelar</button><button>Continuar no GitHub</button></div>
+  </form>
+</dialog>
 </body>
 </html>
