@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gaveta</title>
+<meta name="description" content="Referências de design guardadas por categoria: sites, estúdios, designers, tipografia, livros e mais.">
+<meta name="theme-color" content="#f3f1f4">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M3 6h12l3 5h11v16H3z' fill='%23ff6a3d'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/instrument-sans-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header>
+  <h1><a href="#">Gaveta</a></h1>
+  <div class="tools">
+    <input id="busca" type="search" placeholder="Buscar" aria-label="Buscar por nome ou domínio" autocomplete="off">
+    <button id="sorteio" type="button">Abrir um ao acaso</button>
+  </div>
+</header>
+<nav aria-label="Categorias"></nav>
+<main>
+  <ul id="grade"></ul>
+  <p id="vazio" role="status" hidden></p>
+  <noscript>Esta página precisa de JavaScript. A lista completa está em <a href="links.csv">links.csv</a>.</noscript>
+  <footer>Seleção inicial feita a partir do <a href="https://re-mind.danilocampos.cc/" target="_blank" rel="noopener">Re–mind</a>, de Danilo Campos.</footer>
+</main>
+</body>
+</html>

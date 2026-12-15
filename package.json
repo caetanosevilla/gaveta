@@ -1,0 +1,12 @@
+{
+  "name": "gaveta",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "python3 -m http.server 4173",
+    "thumbs": "node scripts/thumbs.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.0"
+  }
+}
