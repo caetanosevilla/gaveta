@@ -5,7 +5,7 @@ Referências de design guardadas por categoria. Site estático, sem build.
 ## Adicionar um link
 
 1. Acrescente uma linha em `links.csv`: `categoria,url,nome`
-2. Rode `npm run thumbs` para gerar só as miniaturas que faltam (usa o Google Chrome instalado)
+2. Rode `npm install` (só na primeira vez) e `npm run thumbs` para gerar só as miniaturas que faltam (usa o Google Chrome instalado)
 3. Faça commit de `links.csv` e da nova imagem em `thumbs/`
 
 Uma categoria nova vira uma aba sozinha. Sem miniatura, o card mostra o nome do link.
